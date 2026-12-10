@@ -1,0 +1,20 @@
+{
+  "name": "mabrikimmo-plugins",
+  "interface": {
+    "displayName": "Mabrik'Immo"
+  },
+  "plugins": [
+    {
+      "name": "mabrikimmo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mabrikimmo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

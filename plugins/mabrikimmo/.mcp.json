@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mabrikimmo": {
+      "type": "http",
+      "url": "https://app.mabrik.immo/mcp"
+    }
+  }
+}

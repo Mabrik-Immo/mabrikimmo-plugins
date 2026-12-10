@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mabrikimmo",
+  "version": "0.1.1",
+  "description": "Connect to Mabrik'Immo (operations, simulations, profiles, contacts, offers, media) through its remote MCP server, with skills to use it safely.",
+  "author": {
+    "name": "MaBrik'Immo",
+    "url": "https://app.mabrik.immo"
+  },
+  "homepage": "https://github.com/Mabrik-Immo/mabrikimmo-plugins",
+  "repository": "https://github.com/Mabrik-Immo/mabrikimmo-plugins",
+  "license": "MIT",
+  "keywords": ["real-estate", "immobilier", "promotion-immobiliere", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mabrik'Immo",
+        "shortDescription": "Real-estate operations, simulations and contacts",
+        "longDescription": "Read and update your Mabrik'Immo account: operations, financial simulations, profiles, contacts, offers, notaries, planning and media.",
+        "developerName": "MaBrik'Immo",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://app.mabrik.immo",
+        "defaultPrompt": [
+          "Use Mabrik'Immo to list my operations in progress.",
+          "Use Mabrik'Immo to build a simulation for an operation."
+        ]
+      }
+    }
+  }
+}

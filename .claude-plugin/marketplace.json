@@ -1,0 +1,17 @@
+{
+  "name": "mabrikimmo-plugins",
+  "description": "Mabrik'Immo for AI assistants: the remote MCP server and the skills to use it well.",
+  "owner": {
+    "name": "MaBrik'Immo",
+    "url": "https://app.mabrik.immo"
+  },
+  "plugins": [
+    {
+      "name": "mabrikimmo",
+      "source": "./plugins/mabrikimmo",
+      "description": "Connect to Mabrik'Immo (operations, simulations, profiles, contacts, offers, media) and work with it safely.",
+      "category": "productivity",
+      "tags": ["real-estate", "immobilier", "mcp"]
+    }
+  ]
+}

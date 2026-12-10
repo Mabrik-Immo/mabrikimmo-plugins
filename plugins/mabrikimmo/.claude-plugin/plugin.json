@@ -1,0 +1,14 @@
+{
+  "name": "mabrikimmo",
+  "displayName": "Mabrik'Immo",
+  "version": "0.1.1",
+  "description": "Connect Claude Code to Mabrik'Immo (operations, simulations, profiles, contacts, offers, media) through its remote MCP server, with skills to use it safely.",
+  "author": {
+    "name": "MaBrik'Immo",
+    "url": "https://app.mabrik.immo"
+  },
+  "homepage": "https://github.com/Mabrik-Immo/mabrikimmo-plugins",
+  "repository": "https://github.com/Mabrik-Immo/mabrikimmo-plugins",
+  "license": "MIT",
+  "keywords": ["real-estate", "immobilier", "promotion-immobiliere", "mcp"]
+}
